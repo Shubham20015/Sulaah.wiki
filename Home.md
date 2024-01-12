@@ -9,3 +9,9 @@ Welcome to the Sulaah wiki!
   > `spring.jpa.defer-datasource-initialization=true`
   
   This is used to defer the data initialization after hibernate creates all of the tables.
+  [Reference article](https://www.baeldung.com/spring-boot-data-sql-and-schema-sql)
+
+- ## Spring Annotation
+  - `@CreationTimestamp`:- 
+  - `@UpdateTimestamp`:- 
+
