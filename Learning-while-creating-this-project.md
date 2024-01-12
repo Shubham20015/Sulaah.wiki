@@ -1,8 +1,0 @@
-## application.properties
-> `spring.sql.init.mode=always`
-
-This setting is to tell spring that data is initialized using script files (`data.sql` or `schema.sql`). For embedded databases such as H2, this is set to `always` by default.
-
-> `spring.jpa.defer-datasource-initialization=true`
-
-This is used to defer the data initialization after hibernate creates all of the tables.
