@@ -13,15 +13,15 @@ Welcome to the Sulaah wiki!
   [Reference article](https://www.baeldung.com/spring-boot-data-sql-and-schema-sql)
 
 - ## Spring Annotations
-  - `@CreationTimestamp`:- 
-  - `@UpdateTimestamp`:- 
+  - `@CreationTimestamp`:- The @CreationtTimestamp is a convenient annotation that sets the field value to the current timestamp when the entity is first saved.
+  - `@UpdateTimestamp`:- The @UpdateTimestamp is another annotation provided by Hibernate. It automatically sets the field value to the current timestamp on each entity update.
   - `@JsonIgnore`:- This is required to prevent serialization of child object. As jackson serializer ignores fetchType and uses getters directly to get them.
   - `@JoinColumn`:-In a One-to-Many/Many-to-One relationship, the owning side is usually defined on the many side of the relationship. It’s usually the side that owns the foreign key.
 
 - ## Why use `@joinTable` and mappedBy propeties ?
-In this [article](https://www.baeldung.com/jpa-joincolumn-vs-mappedby), we looked at the difference between @JoinColumn and mappedBy and how to use them in a one-to-many **bidirectional relationship**.
+       In this [article](https://www.baeldung.com/jpa-joincolumn-vs-mappedby), we looked at the difference between @JoinColumn and mappedBy and how to use them in a one-to-many **bidirectional relationship**.
 
-The @JoinColumn annotation defines the actual physical mapping on the owning side. On the other hand, the referencing side is defined using the mappedBy attribute of the @OneToMany annotation.
+       The @JoinColumn annotation defines the actual physical mapping on the owning side. On the other hand, the referencing side is defined using the mappedBy attribute of the @OneToMany annotation.
 
-Refer to the last two questions also of this [ChatGPT conversation](https://chat.openai.com/share/3fff2547-e217-41ec-bfc6-33345578a3c0)
+       Refer to the last two questions also of this [ChatGPT conversation](https://chat.openai.com/share/3fff2547-e217-41ec-bfc6-33345578a3c0)
 
