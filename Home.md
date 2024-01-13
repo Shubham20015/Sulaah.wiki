@@ -1,6 +1,6 @@
 Welcome to the Sulaah wiki!
 
-# Learning while creating this project
+# Learnings while creating this project
 - ## application.properties
   > `spring.sql.init.mode=always`
   
@@ -11,7 +11,7 @@ Welcome to the Sulaah wiki!
   This is used to defer the data initialization after hibernate creates all of the tables.
   [Reference article](https://www.baeldung.com/spring-boot-data-sql-and-schema-sql)
 
-- ## Spring Annotation
+- ## Spring Annotations
   - `@CreationTimestamp`:- 
   - `@UpdateTimestamp`:- 
 
